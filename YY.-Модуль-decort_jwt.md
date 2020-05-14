@@ -37,12 +37,12 @@
       oauth2_url: "https://sso.digitalenergy.online"
       validity: 1200
     delegate_to: localhost
-    register: token
+    register: my_token
 
   - name: manage KVM VM in JWT authorization mode
     decort_kvmvm:
       authenticator: jwt
-      jwt: "{{ token.jwt }}"
+      jwt: "{{ my_token.jwt }}"
       controller_url: "https://cloud.digitalenergy.online"
       name: NewVM01
       state: present
@@ -52,8 +52,8 @@
 ...
 ```
 
-Обратите внимание, как используется JWT при создании нового виртуального сервера (в предположении, что результат выполнения _task_ для модуля _decort_jwt_ был сохранен в переменной `token`):
+Обратите внимание, как используется JWT при создании нового виртуального сервера (в предположении, что результат выполнения _task_ для модуля _decort_jwt_ был сохранен в переменной `my_token`):
 
-`    jwt: "{{ token.jwt }}"`
+`    jwt: "{{ my_token.jwt }}"`
 
 
