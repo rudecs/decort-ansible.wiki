@@ -102,5 +102,4 @@
     annotation: "My 1st VM created and managed with DECORT KVMVM module"
     delegate_to: localhost
     register: new_vm
-...
 ```
