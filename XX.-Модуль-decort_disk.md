@@ -1,11 +1,10 @@
 # Модуль decort_disk
 ## XX.1 Обзор модуля _decort_disk_
-Модуль _decort_disk_ предназначен для 
-1. text.
-2. text:
-    - text.
-    - text.
-3. text.
+Модуль _decort_disk_ предназначен для управления дисковыми ресурсами в платформе DECORT:
+1. создание / удаление диска;
+2. изменение размера диска.
+
+Подключение дисковых ресурсов к виртуальным серверам выполняется с помощью модуля _decor_compute_ (подробнее см. )
 
 ## XX.2 Параметры модуля _decort_disk_
 Ниже в алфавитном порядке приведен полный список параметров для модуля _decort_disk_. Актуальную информацию по параметрам, которые поддерживает версия модуля, установленного на вашем Ansible-сервере, можно получить командой:
@@ -53,17 +52,31 @@
 
 
 ## XX.4 Пример использования модуля _decort_disk_
-В данном примере XXX.
+
+В данном примере создаётся диск размером 50ГБ (`size: 50`) на ресурсах системы хранения, доступной через Storage Endpoint provider под номером 1 (`sep_id: 1`) в пуле "data01".
 
 ```
-- name: xxxx
+- name: manage data disk
   decort_disk:
     authenticator: oauth2
     app_id: "{{ my_app_id }}"
     app_secret: "{{ my_app_secret }}"
     oauth2_url: "https://sso.digitalenergy.online"
     controller_url: "https://cloud.digitalenergy.online"
-    
+    name: "DataDisk01"
+    size: 50
+    account_name: "MyAccount"
+    sep_id: 1
+    pool: data01
+    state: present
+    register: my_data_disk01
     delegate_to: localhost
-...
 ```
+
+Здесь результат работы модуля _decort_disk_ записывается в переменную `my_data_disk01`. Если в следующих задачах потребуется использовать созданный таким образом диск, то его идентификатор будет доступен как
+
+```
+   "{{ my_data_disk01.facts.id }}"
+```
+
+
