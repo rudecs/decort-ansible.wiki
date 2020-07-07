@@ -1,3 +1,5 @@
+**Раздел находится в разработке**
+
 # Модуль decort_account
 ## XX.1 Обзор модуля _decort_account_
 Модуль _decort_account_ предназначен для 
