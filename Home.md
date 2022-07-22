@@ -1,14 +1,20 @@
-# Содержание - Модули DECORT для Ansible
-1. [Введение]()
-2. ["Короче, Склифосовский!"](https://github.com/rudecs/decort-ansible/wiki/02.-%D0%9A%D0%BE%D1%80%D0%BE%D1%87%D0%B5,-%D0%A1%D0%BA%D0%BB%D0%B8%D1%84%D0%BE%D1%81%D0%BE%D1%84%D1%81%D0%BA%D0%B8%D0%B9!)
-3. [Обзор облачной платформы DECORT]()
-    - [Основные понятия]()
-4. [Модуль _decort_kvmvm_](https://github.com/rudecs/decort-ansible/wiki/04.-%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_kvmvm) - управление виртуальными серверами KVM.
-5. [Модуль _decort_osimage_](https://github.com/rudecs/decort-ansible/wiki/05.-%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_osimage) - получение идентификатора образа ОС.
-6. [Модуль _decort_disk_](https://github.com/rudecs/decort-ansible/wiki/06.-%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_disk) - управление дисковыми ресурсами.
-7. [Модуль _decort_pfw_](https://github.com/rudecs/decort-ansible/wiki/07.-%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_pfw) - настройки правил трансляции сетевых портов для виртуального сервера.
-8. [Модуль _decort_rg_](https://github.com/rudecs/decort-ansible/wiki/08.-%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_rg) - управление ресурсными группами.
-9. [Модуль _decort_vins_](https://github.com/rudecs/decort-ansible/wiki/09.-%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_vins) - управление виртуальными сетевыми сегментами.
-10. [Модуль _decort_jwt_](https://github.com/rudecs/decort-ansible/wiki/10.-%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_jwt) - получение авторизационного токена.
-11. [Модуль _decort_account_]() - получение информации об учётной записи (account).
-
+1. [Введение](https://github.com/rudecs/decort-ansible/wiki/%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5)
+    - [Введение](https://github.com/rudecs/decort-ansible/wiki/%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5#%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5)
+    - [Системные требования](https://github.com/rudecs/decort-ansible/wiki/%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5#%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B5-%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
+    - [Подготовка к работе](https://github.com/rudecs/decort-ansible/wiki/%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5#%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0-%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5)
+2. [Обзор облачной платформы DECORT.](https://github.com/rudecs/decort-ansible/wiki/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D1%8B-DECORT)
+    - [Основные понятия](https://github.com/rudecs/decort-ansible/wiki/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D1%8B-DECORT#%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D0%BD%D1%8F%D1%82%D0%B8%D1%8F)
+    - [Способы авторизации](https://github.com/rudecs/decort-ansible/wiki/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D1%8B-DECORT#%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D1%8B-%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8)
+3. Ansible модули DECORT:
+    - [Модуль decort_kvmvm](https://github.com/rudecs/decort-ansible/wiki/%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_kvmvm) - управление виртуальными серверами KVM.
+    - [Модуль decort_osimage](https://github.com/rudecs/decort-ansible/wiki/%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_osimage) - получение идентификатора образа ОС.
+    - [Модуль decort_disk](https://github.com/rudecs/decort-ansible/wiki/%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_disk) - управление дисковыми ресурсами.
+    - [Модуль decort_pfw](https://github.com/rudecs/decort-ansible/wiki/%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_pfw) - настройки правил трансляции сетевых портов для виртуального сервера.
+    - [Модуль decort_rg](https://github.com/rudecs/decort-ansible/wiki/%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_rg) - управление ресурсными группами.
+    - [Модуль decort_vins](https://github.com/rudecs/decort-ansible/wiki/%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_vins) - управление виртуальными сетевыми сегментами.
+    - [Модуль decort_jwt](https://github.com/rudecs/decort-ansible/wiki/%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_jwt) - получение авторизационного токена.
+    - [Модуль decort_bservice](https://github.com/rudecs/decort-ansible/wiki/%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_bservice) - управление Basic сервисами.
+    - [Модуль decort_group](https://github.com/rudecs/decort-ansible/wiki/%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_group)- управление группами виртуальных серверов.
+    - [Модуль decort_k8s](https://github.com/rudecs/decort-ansible/wiki/%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-decort_k8s)- управление кластерами Kubernetes.
+4. [Полезные советы](https://github.com/rudecs/decort-ansible/wiki/%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D0%B5-%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%8B)
+    - [Как хранить авторизационную информацию отдельно от плейбука.](https://github.com/rudecs/decort-ansible/wiki/%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D0%B5-%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%8B#41-%D0%BA%D0%B0%D0%BA-%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D1%82%D1%8C-%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%83%D1%8E-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8E-%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%BE%D1%82-%D0%BF%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D0%BA%D0%B0)
